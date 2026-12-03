@@ -23,7 +23,7 @@ export const AI_PROVIDER_GROUPS: Array<{ id: AiProviderGroupId; label: string }>
   { id: "custom", label: "自定义" },
 ];
 
-// November 2026 additions verified against provider documentation and OpenRouter's model catalog.
+// Model IDs are specific to each provider and gateway.
 export const AI_PROVIDERS: AiProviderDefinition[] = [
   {
     id: "deepseek",
@@ -69,7 +69,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     group: "domestic",
     baseUrl: "https://open.bigmodel.cn/api/paas/v4",
     defaultModel: "glm-5.3-flash",
-    models: ["glm-5.3-flash", "glm-5.3-flashx", "glm-5.3"],
+    models: ["glm-5.3-flash", "glm-5.4", "glm-5.3-flashx", "glm-5.3"],
   },
   {
     id: "volcengine",
@@ -129,12 +129,12 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     label: "Anthropic Claude",
     group: "international",
     baseUrl: "https://openrouter.ai/api/v1",
-    defaultModel: "anthropic/claude-fable-5.1",
+    defaultModel: "anthropic/claude-sonnet-5.5",
     models: [
+      "anthropic/claude-sonnet-5.5",
       "anthropic/claude-fable-5.2",
       "anthropic/claude-fable-5.1",
       "anthropic/claude-opus-5.5",
-      "anthropic/claude-sonnet-5.5",
       "anthropic/claude-haiku-5.5",
       "anthropic/claude-haiku-4.5",
     ],
@@ -192,7 +192,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     label: "OpenRouter",
     group: "aggregator",
     baseUrl: "https://openrouter.ai/api/v1",
-    defaultModel: "openai/gpt-6.1-sol",
+    defaultModel: "openai/gpt-6.2-sol",
     models: [
       "openai/gpt-6.2-sol",
       "openai/gpt-6.2-astra",
@@ -227,6 +227,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "minimax/minimax-m3.1-flash",
       "minimax/minimax-m3",
       "minimax/minimax-m2.7",
+      "z-ai/glm-5.4",
       "z-ai/glm-5.3-flash",
       "z-ai/glm-5.3-flashx",
       "z-ai/glm-5.3",
@@ -234,6 +235,9 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "x-ai/grok-4.7",
       "mistralai/mistral-medium-3-5",
       "mistralai/mistral-large-4-0",
+      "stepfun/step-5",
+      "xiaomi/mimo-v2.6-flash-mopd",
+      "amazon/ergo-1.0",
       "tencent/hy4-flash",
       "thinkingmachines/inkling-2-mini",
       "openai/gpt-oss-120b",

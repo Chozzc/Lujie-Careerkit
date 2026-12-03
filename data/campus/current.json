@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceName": "27届实习校招投递表与招聘公告增补",
-  "preparedAt": "2026-11-23",
+  "preparedAt": "2026-12-03",
   "records": [
     {
       "id": "fs-fdb9a3ef69f0e039",
@@ -45704,7 +45704,7 @@
       "exams": [
         "未明确"
       ],
-      "reviewNote": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：西安交通大学12月2日就业汇总复核同一投递批次，注明面向2026年7月至2027年7月毕业的硕博。职位方向及细分条件见 https://eie.xjtu.edu.cn/dzxxxb/info/1051/11468.htm 。截止日和逐岗开放状态待核实。",
       "sourceRows": "1896"
     },
     {
@@ -68426,12 +68426,12 @@
       "deadlineRaw": "填报截止日期以各单位招聘公告为准",
       "deadlineDate": null,
       "applyUrl": "https://zhaopin.sgcc.com.cn",
-      "noticeUrl": "https://www.gzhgz.com/show-4014-60291.html",
+      "noticeUrl": "https://wap.sasac.gov.cn/n2588035/n2588325/c36212308/content.html",
       "exams": [
         "需要笔试"
       ],
       "sourceRows": "",
-      "reviewNote": "2026-11-23 20:05（北京时间）核验：已读国家电网公告转载，国务院国资委招聘栏目11月19日刊发同名公告。集团正文要求按各单位的截止日期报名；统一笔试暂定12月6日。"
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：核对国务院国资委刊发的国家电网原文。集团公告规定截止日期以各单位公告为准，统一笔试初定12月6日。"
     },
     {
       "id": "research-20261123-sgcc-shanghai",
@@ -68602,6 +68602,270 @@
       ],
       "sourceRows": "",
       "reviewNote": "2026-11-23 20:05（北京时间）核验：济南市人社局刊载校招信息，按公告二维码获取完整岗位和报名说明。"
+    },
+    {
+      "id": "research-20261203-china-financial-electronics",
+      "company": "中国金融电子化集团有限公司",
+      "companyType": "央国企",
+      "industry": "金融科技",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京",
+      "positions": "应用开发、系统开发、安全技术、安全评估、标准实施、研究，共6个岗位、16人",
+      "updatedAt": "2026-11-25",
+      "deadlineRaw": "2026年12月14日18:00",
+      "deadlineDate": "2026-12-14",
+      "applyUrl": null,
+      "noticeUrl": "https://www.icfcc.com/col98/1105",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：集团官网发布，公告附件提供岗位表和报名二维码。"
+    },
+    {
+      "id": "research-20261203-china-chengtong",
+      "company": "中国诚通控股集团有限公司",
+      "companyType": "央国企",
+      "industry": "投资/综合",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京、天津、上海、南京、苏州、深圳等",
+      "positions": "管理、金融投资、科技研发、财务、市场、管理培训生等方向",
+      "updatedAt": null,
+      "deadlineRaw": "2026年12月18日",
+      "deadlineDate": "2026-12-18",
+      "applyUrl": "https://ccthr8.zhiye.com/",
+      "noticeUrl": "https://www.gwy.com/gqzp/416411.html",
+      "exams": [
+        "按岗位安排"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：已核对招聘专题，岗位范围和截止日见公告转载。"
+    },
+    {
+      "id": "research-20261203-water-network-investment",
+      "company": "中国南水北调集团水网投资有限公司",
+      "companyType": "央国企",
+      "industry": "水利/能源",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "水网投资公司秋季校招，岗位及职责见招聘专题附件1",
+      "updatedAt": null,
+      "deadlineRaw": "2026年12月11日24:00",
+      "deadlineDate": "2026-12-11",
+      "applyUrl": "https://campus.51job.com/nsbdxny2026/index.html",
+      "noticeUrl": "https://campus.51job.com/nsbdxny2026/index.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：招聘方前程无忧专题发布，要求应届生于2027年7月底前取得毕业证和学位证。"
+    },
+    {
+      "id": "research-20261203-chengdu-exchange",
+      "company": "成都交易集团有限公司",
+      "companyType": "地方国企",
+      "industry": "公共资源交易",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "成都",
+      "positions": "管理培训生（综合管理、企业经营管理等方向），具体以岗位需求表为准",
+      "updatedAt": "2026-11-26",
+      "deadlineRaw": "2026年12月31日",
+      "deadlineDate": "2026-12-31",
+      "applyUrl": "https://xyz.51job.com/consumer/pc/home/index?ctmid=9436877",
+      "noticeUrl": "https://www.shanganclaw.com/announcements/218154/",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：公告转载与招聘岗位附件交叉核对。以附件明确的2027届应届生要求为准：https://hera.fbstatic.cn/470743257658368.pdf"
+    },
+    {
+      "id": "research-20261203-xian-rail-1",
+      "company": "中国铁路西安局集团有限公司",
+      "companyType": "央国企",
+      "industry": "轨道交通",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "西安、宝鸡、安康、延安、汉中、榆林等",
+      "positions": "公告（一）：本科及以上466人，涵盖车务、客运、货运、机务、车辆、工务、电务、供电、财务、法律、卫生防疫等",
+      "updatedAt": "2026-11-17",
+      "deadlineRaw": "2027年4月15日",
+      "deadlineDate": "2027-04-15",
+      "applyUrl": "https://rczp.china-railway.com.cn/",
+      "noticeUrl": "https://jy.buu.edu.cn/art/2026/11/23/art_29313_843861.html",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：北京联合大学就业平台刊载招聘公告，按本科及以上批次独立收录。"
+    },
+    {
+      "id": "research-20261203-xian-rail-2",
+      "company": "中国铁路西安局集团有限公司",
+      "companyType": "央国企",
+      "industry": "轨道交通",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "陕西及铁路沿线",
+      "positions": "公告（二）：高职（大专）操作技能岗，包括车务、机务、车辆、工务、电务、供电等",
+      "updatedAt": null,
+      "deadlineRaw": "2026年12月15日",
+      "deadlineDate": "2026-12-15",
+      "applyUrl": "https://rczp.china-railway.com.cn/",
+      "noticeUrl": "https://lztdzy.bysjy.com.cn/detail/news?id=1860758&type_id=8760",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：高校就业网转载，按高职（大专）批次独立收录。"
+    },
+    {
+      "id": "research-20261203-casc",
+      "company": "中国航空器材集团有限公司",
+      "companyType": "央国企",
+      "industry": "航空/物流",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "航材、航空技术、物流及职能方向，具体查看招聘专区岗位",
+      "updatedAt": "2026-11-12",
+      "deadlineRaw": "以招聘平台各岗位为准",
+      "deadlineDate": null,
+      "applyUrl": "https://casc.iguopin.com/job",
+      "noticeUrl": "https://www.gwy.com/gqzp/415630.html",
+      "exams": [
+        "按岗位安排"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：已核对国聘投递入口和公告转载。公告正文未列统一报名截止日。"
+    },
+    {
+      "id": "research-20261203-tsinghua",
+      "company": "清华大学",
+      "companyType": "事业单位",
+      "industry": "教育/科研",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京",
+      "positions": "面向2027年度应届毕业生公开招聘高校管理和服务岗位，计划约30个",
+      "updatedAt": "2026-12-02",
+      "deadlineRaw": "2026年12月13日",
+      "deadlineDate": "2026-12-13",
+      "applyUrl": "https://wenjuan.tsinghua.edu.cn/s/MNzQ7r/#",
+      "noticeUrl": "https://www.tsinghua.edu.cn/rsc/info/1044/2032.htm",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：清华大学人事处发布，具体岗位见附表。"
+    },
+    {
+      "id": "research-20261203-esph",
+      "company": "教育科学出版社有限公司",
+      "companyType": "央国企",
+      "industry": "出版/教育",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京",
+      "positions": "物理编辑、科学编辑、理工科编辑、文科编辑，共5人",
+      "updatedAt": "2026-11-24",
+      "deadlineRaw": "2026年12月2日24:00",
+      "deadlineDate": "2026-12-02",
+      "applyUrl": "https://jybzp.chsi.com.cn",
+      "noticeUrl": "https://www.esph.com.cn/zxzx/tzgg/4d495a1002004cc98d0b9ad9137a3088.htm",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：出版社官网原文。核验日至报名截止日已过，保留此批历史信息。"
+    },
+    {
+      "id": "research-20261203-hangzhou-metro",
+      "company": "杭州地铁运营有限公司",
+      "companyType": "地方国企",
+      "industry": "轨道交通",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "杭州",
+      "positions": "菁彩生、电客车司机、站场设备维修工、信号维修工",
+      "updatedAt": "2026-11-27",
+      "deadlineRaw": "2026年12月27日",
+      "deadlineDate": "2026-12-27",
+      "applyUrl": "https://www.hzmetrojob.com/",
+      "noticeUrl": "https://job.hust.edu.cn/zpinfo1/2472061.htm",
+      "exams": [
+        "按岗位安排"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：华中科技大学就业网刊载招聘方简章。投递系统内岗位状态待核实。"
+    },
+    {
+      "id": "research-20261203-hongke-supplement",
+      "company": "虹科",
+      "companyType": "民企",
+      "industry": "工业智能/汽车电子",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "广州及其他城市（按岗位）",
+      "positions": "秋招补录正式岗位：智驾仿真测试开发、智驾数据软件开发，以及工业智能化、IT基础设施等方向",
+      "updatedAt": "2026-11-19",
+      "deadlineRaw": "招满即止",
+      "deadlineDate": null,
+      "applyUrl": "https://job.hkaco.com/",
+      "noticeUrl": "https://career.muc.edu.cn/front/zwxx.jspa?xqzwId=39068&zpxxId=31843",
+      "exams": [
+        "按岗位安排"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-03 19:04（北京时间）核验：中央民族大学就业网刊载补录简章。仅收录应届正式岗，和原秋招批次分别保留。"
     }
   ]
 }

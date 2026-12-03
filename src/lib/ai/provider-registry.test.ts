@@ -32,7 +32,7 @@ describe("AI provider registry", () => {
     expect(getDefaultAiModel("qwen")).toBe("qwen3.8-flash");
     expect(getDefaultAiModel("gemini-via-openrouter")).toBe("google/gemini-3.8-flash");
     expect(getDefaultAiModel("zhipu")).toBe("glm-5.3-flash");
-    expect(getDefaultAiModel("anthropic-via-openrouter")).toBe("anthropic/claude-fable-5.1");
+    expect(getDefaultAiModel("anthropic-via-openrouter")).toBe("anthropic/claude-sonnet-5.5");
     expect(getAiProvider("siliconflow").baseUrl).toBe("https://api.siliconflow.cn/v1");
     expect(getAiProvider("siliconflow").models).toContain("Pro/moonshotai/Kimi-K2.6");
     expect(getAiProvider("siliconflow").models).toContain("Pro/zai-org/GLM-5.1");
@@ -59,7 +59,7 @@ describe("AI provider registry", () => {
     expect(getAiProvider("ollama").models).toContain("gpt-oss:120b");
     expect(getDefaultAiModel("mistral")).toBe("mistral-medium-3-5");
     expect(getAiProvider("mistral").models).toContain("mistral-small-latest");
-    expect(getDefaultAiModel("openrouter")).toBe("openai/gpt-6.1-sol");
+    expect(getDefaultAiModel("openrouter")).toBe("openai/gpt-6.2-sol");
     expect(getAiProvider("openrouter").models).toContain("mistralai/mistral-medium-3-5");
   });
 
@@ -84,6 +84,7 @@ describe("AI provider registry", () => {
       moonshot: ["kimi-k3.1-pro", "kimi-k3.1-pro-highspeed"],
       openai: ["gpt-6.2-sol", "gpt-6.2-astra", "gpt-6.1-terra"],
       qwen: ["qwen4-max"],
+      zhipu: ["glm-5.4"],
       siliconflow: ["deepseek-ai/DeepSeek-V4.1-Flash", "zai-org/GLM-5.3-Flash"],
       "anthropic-via-openrouter": ["anthropic/claude-fable-5.2", "anthropic/claude-haiku-5.5"],
       "gemini-via-openrouter": ["google/gemini-4-neon", "google/gemini-4-argon", "google/gemini-4-carbon", "google/gemini-4-hydrogen"],
@@ -96,8 +97,11 @@ describe("AI provider registry", () => {
     }
     expect(getAiProvider("openrouter").models).toEqual(expect.arrayContaining([
       "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "google/gemini-4-neon", "qwen/qwen4-max",
+      "z-ai/glm-5.4", "stepfun/step-5", "xiaomi/mimo-v2.6-flash-mopd", "amazon/ergo-1.0",
       "tencent/hy4-flash", "thinkingmachines/inkling-2-mini",
     ]));
+    expect(getCurrentAiModel("anthropic-via-openrouter", "anthropic/claude-fable-5.1")).toBe("anthropic/claude-fable-5.1");
+    expect(getCurrentAiModel("openrouter", "openai/gpt-6.1-sol")).toBe("openai/gpt-6.1-sol");
     expect(getDefaultAiModel("moonshot")).toBe("kimi-k3.1-pro");
     expect(getCurrentAiModel("moonshot", "kimi-k2.5")).toBe("kimi-k3.1-pro");
     expect(getCurrentAiModel("moonshot", "kimi-k2.6")).toBe("kimi-k2.6");
