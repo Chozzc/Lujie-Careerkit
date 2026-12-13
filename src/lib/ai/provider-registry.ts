@@ -39,7 +39,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     group: "domestic",
     baseUrl: "https://api.minimax.cn/v1",
     defaultModel: "MiniMax-M3.1-Flash",
-    models: ["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2.7-highspeed"],
+    models: ["MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2.7-highspeed"],
   },
   {
     id: "qwen",
@@ -49,6 +49,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     defaultModel: "qwen3.8-flash",
     models: [
       "qwen3.8-flash",
+      "qwen4-35b-a3b",
       "qwen4-max",
       "qwen3.8-max",
       "qwen3.7-plus",
@@ -114,6 +115,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     defaultModel: "gpt-6-luna",
     models: [
       "gpt-6.2-sol",
+      "gpt-6.3-astra",
       "gpt-6.2-astra",
       "gpt-6-luna",
       "gpt-6.1-sol",
@@ -185,6 +187,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     models: [
       "openai/gpt-oss-120b",
       "openai/gpt-oss-20b",
+      "qwen/qwen3.8-27b",
     ],
   },
   {
@@ -195,6 +198,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
     defaultModel: "openai/gpt-6.2-sol",
     models: [
       "openai/gpt-6.2-sol",
+      "openai/gpt-6.3-astra",
       "openai/gpt-6.2-astra",
       "openai/gpt-6.1-sol",
       "openai/gpt-6.1-terra",
@@ -218,6 +222,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "deepseek/deepseek-v4.1-flash",
       "deepseek/deepseek-v4.1-flash-1017",
       "qwen/qwen4-max",
+      "qwen/qwen4-35b-a3b",
       "qwen/qwen3.8-flash",
       "qwen/qwen3.8-max-0902",
       "qwen/qwen3.8-max-prime",
@@ -225,6 +230,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "moonshotai/kimi-k3",
       "moonshotai/kimi-k3.1-pro",
       "minimax/minimax-m3.1-flash",
+      "minimax/minimax-m4",
       "minimax/minimax-m3",
       "minimax/minimax-m2.7",
       "z-ai/glm-5.4",

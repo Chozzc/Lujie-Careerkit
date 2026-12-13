@@ -72,8 +72,8 @@ describe("AI provider registry", () => {
   it("offers MiniMax pay-as-you-go models without advertising the plan-only preview", () => {
     const minimax = getAiProvider("minimax");
     expect(minimax).toMatchObject({ group: "domestic", baseUrl: "https://api.minimax.cn/v1", defaultModel: "MiniMax-M3.1-Flash" });
-    expect(minimax.models).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2.7-highspeed"]);
-    expect(getAiProvider("openrouter").models).toContain("minimax/minimax-m3");
+    expect(minimax.models).toEqual(["MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2.7-highspeed"]);
+    expect(getAiProvider("openrouter").models).toEqual(expect.arrayContaining(["minimax/minimax-m3", "minimax/minimax-m4"]));
     expect(getAiProvider("openrouter").models).toContain("minimax/minimax-m2.7");
     expect(getAiProvider("siliconflow").models).toContain("Qwen/Qwen3.8-27B");
     expect(getAiProvider("siliconflow").models).toContain("zai-org/GLM-5.3");
@@ -82,9 +82,10 @@ describe("AI provider registry", () => {
   it("offers verified model releases without replacing working saved model choices", () => {
     const additions: Record<string, string[]> = {
       moonshot: ["kimi-k3.1-pro", "kimi-k3.1-pro-highspeed"],
-      openai: ["gpt-6.2-sol", "gpt-6.2-astra", "gpt-6.1-terra"],
-      qwen: ["qwen4-max"],
+      openai: ["gpt-6.3-astra", "gpt-6.2-sol", "gpt-6.2-astra", "gpt-6.1-terra"],
+      qwen: ["qwen4-max", "qwen4-35b-a3b"],
       zhipu: ["glm-5.4"],
+      groq: ["qwen/qwen3.8-27b"],
       siliconflow: ["deepseek-ai/DeepSeek-V4.1-Flash", "zai-org/GLM-5.3-Flash"],
       "anthropic-via-openrouter": ["anthropic/claude-fable-5.2", "anthropic/claude-haiku-5.5"],
       "gemini-via-openrouter": ["google/gemini-4-neon", "google/gemini-4-argon", "google/gemini-4-carbon", "google/gemini-4-hydrogen"],
@@ -96,8 +97,8 @@ describe("AI provider registry", () => {
       expect(new Set(getAiProvider(id).models).size).toBe(getAiProvider(id).models.length);
     }
     expect(getAiProvider("openrouter").models).toEqual(expect.arrayContaining([
-      "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "google/gemini-4-neon", "qwen/qwen4-max",
-      "z-ai/glm-5.4", "stepfun/step-5", "xiaomi/mimo-v2.6-flash-mopd", "amazon/ergo-1.0",
+      "openai/gpt-6.3-astra", "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "google/gemini-4-neon", "qwen/qwen4-max",
+      "qwen/qwen4-35b-a3b", "z-ai/glm-5.4", "stepfun/step-5", "xiaomi/mimo-v2.6-flash-mopd", "amazon/ergo-1.0",
       "tencent/hy4-flash", "thinkingmachines/inkling-2-mini",
     ]));
     expect(getCurrentAiModel("anthropic-via-openrouter", "anthropic/claude-fable-5.1")).toBe("anthropic/claude-fable-5.1");

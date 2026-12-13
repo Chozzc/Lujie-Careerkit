@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceName": "27届实习校招投递表与招聘公告增补",
-  "preparedAt": "2026-12-03",
+  "preparedAt": "2026-12-13",
   "records": [
     {
       "id": "fs-fdb9a3ef69f0e039",
@@ -22146,7 +22146,7 @@
       "exams": [
         "需要笔试"
       ],
-      "reviewNote": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：四川美术学院11月30日刊载同一秋招批次的即将截止提醒，未列明确截止日。逐岗状态待核实。 来源 https://www.scfai.edu.cn/xsc/info/1015/22602.htm",
       "sourceRows": "924"
     },
     {
@@ -32401,14 +32401,14 @@
       "location": "深圳",
       "positions": "嵌入式软件开发工程师、硬件工程师、前端开发工程师、结构工程师、工业设计、产品认证工程师、硬件测试工程师、海外渠道销售、海外商务运营、跨境电商运营、数字营销、视觉设计、视频剪辑、计划专员、物流专员、现场支持工程师、法务专员、知识产权专员",
       "updatedAt": "2026-08-20",
-      "deadlineRaw": "尽快投递",
+      "deadlineRaw": "预计12月18日截止",
       "deadlineDate": null,
       "applyUrl": "https://hr.reolink.com.cn/social-recruitment/reo/136005/#/",
       "noticeUrl": "https://mp.weixin.qq.com/s/Vf-iRO6f6o0x8KYPNMry0g?scene=1&click_id=1204095493",
       "exams": [
         "需要笔试"
       ],
-      "reviewNote": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：四川美术学院刊载该秋招批次的预计网申截止日期。仍按预计日期记录，具体以招聘系统为准。 来源 https://www.scfai.edu.cn/xsc/info/1015/22592.htm",
       "sourceRows": "1320"
     },
     {
@@ -37626,7 +37626,7 @@
       "exams": [
         "未明确"
       ],
-      "reviewNote": "",
+      "reviewNote": "2026-12-13（北京时间）核验：南开大学就业网刊发大连新东方2027届招聘简章，12月17日15:00为线上宣讲时间。保留原提前批记录，另附简章 https://career.nankai.edu.cn/correcruit/content/id/120943.html 。本公告未给统一报名截止。",
       "sourceRows": "1587"
     },
     {
@@ -68866,6 +68866,294 @@
       ],
       "sourceRows": "",
       "reviewNote": "2026-12-03 19:04（北京时间）核验：中央民族大学就业网刊载补录简章。仅收录应届正式岗，和原秋招批次分别保留。"
+    },
+    {
+      "id": "research-20261210-linshang-bank",
+      "company": "临商银行股份有限公司",
+      "companyType": "银行",
+      "industry": "银行",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "面向高校毕业生招聘100人，具体岗位与机构见公告附件",
+      "updatedAt": "2026-11-24",
+      "deadlineRaw": "2026年12月13日",
+      "deadlineDate": "2026-12-13",
+      "applyUrl": "https://xyzp.51job.com/lsb2027",
+      "noticeUrl": "https://www.lsbchina.com/lsbchina/2026-11/24/article_2026112411162789831.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：银行官网发布，报名每人限报1岗。"
+    },
+    {
+      "id": "research-20261210-bank-of-tianjin",
+      "company": "天津银行股份有限公司",
+      "companyType": "银行",
+      "industry": "银行",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "天津、北京、上海、河北、山东、四川（按分支机构）",
+      "positions": "总行业务管理、信息科技及分支机构业务类岗位",
+      "updatedAt": "2026-11-23",
+      "deadlineRaw": "2026年12月27日24:00",
+      "deadlineDate": "2026-12-27",
+      "applyUrl": "https://bankoftianjin.zhaopin.com",
+      "noticeUrl": "https://www.bankoftianjin.com/tianjincareer/zpgg/2026112311415120006/index.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：银行官网发布，具体毕业时间要求按总行或分支机构岗位区分。"
+    },
+    {
+      "id": "research-20261210-xinhua",
+      "company": "新华通讯社",
+      "companyType": "事业单位",
+      "industry": "新闻/传媒",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "全国（按单位和岗位）",
+      "positions": "总社91名，国内分社及属地经营分支机构51名；具体岗位以招聘网为准",
+      "updatedAt": "2026-11-30",
+      "deadlineRaw": "2026年12月10日18:00",
+      "deadlineDate": "2026-12-10",
+      "applyUrl": "https://job.xinhua-news.cn",
+      "noticeUrl": "https://www.scfai.edu.cn/xsc/info/1015/22642.htm",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：四川美术学院刊载总社简章；新华社甘肃分社公告也确认同一报名截止时间。"
+    },
+    {
+      "id": "research-20261210-daxin",
+      "company": "大信会计师事务所",
+      "companyType": "未明确",
+      "industry": "专业服务/会计审计",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "审计、风控审计、IT审计、咨询、数据治理、职能，面向2027届本科及硕士",
+      "updatedAt": null,
+      "deadlineRaw": "2027年1月31日",
+      "deadlineDate": "2027-01-31",
+      "applyUrl": null,
+      "noticeUrl": "https://career.tjcu.edu.cn/recruitment/content/type/2/id/910.html",
+      "exams": [
+        "按岗位安排"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：天津商业大学刊载招聘方校招简章，网申入口见公告二维码。"
+    },
+    {
+      "id": "research-20261210-duoyi-supplement",
+      "company": "多益网络",
+      "companyType": "民企",
+      "industry": "互联网/游戏",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "2027届校园招聘补录批次，具体岗位以招聘站为准",
+      "updatedAt": "2026-12-01",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://xz.duoyi.com/v40/#/",
+      "noticeUrl": "https://www.scfai.edu.cn/xsc/info/1015/22672.htm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-10 13:26（北京时间）核验：四川美术学院刊发补录通知，按独立秋招补录批次收录；逐岗状态及报名截止日期待核实。"
+    },
+    {
+      "id": "research-20261213-nucc",
+      "company": "网联清算有限公司",
+      "companyType": "国企",
+      "industry": "金融/支付清算",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京,上海",
+      "positions": "应用研发、AI研发、网络工程、安全攻防、研发、数据分析，以及业务、财务和宣传相关岗位",
+      "updatedAt": "2026-12-10",
+      "deadlineRaw": "2027-01-04",
+      "deadlineDate": "2027-01-04",
+      "applyUrl": "https://nucc.zhaopin.com/",
+      "noticeUrl": "https://www.shanganclaw.com/announcements/225912/",
+      "exams": [
+        "需要笔试"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：已比对公告转载和岗位表，10个岗位共15人，每人限报一岗。报名网址由公告给出，未确认逐岗开放状态。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-yutong-supplement",
+      "company": "宇通集团",
+      "companyType": "民企",
+      "industry": "车企/汽车零部件",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "郑州",
+      "positions": "研发技术、生产运营、销售及售后、综合职能",
+      "updatedAt": "2026-12-09",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://join.yutong.com/campus-recruitment/yutong/172567?locale=zh-CN",
+      "noticeUrl": "https://haue.goworkla.cn/module/position_brief_detail/id-116074/nid-6488",
+      "exams": [
+        "未明确"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：河南工程学院发布补录消息，招聘官网可定位校园招聘入口。本科及硕士的岗位范围见 https://www.upcv.tech/xiaozhao/cmxhor3l600bam9kduhcnnid7.html 。与此前提前批分开收录，未核到统一网申截止。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-znv-supplement",
+      "company": "深圳力维智联技术有限公司",
+      "companyType": "民企",
+      "industry": "科技",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "西安,南京,深圳,北京",
+      "positions": "算法工程师、Agent平台开发、AI架构、嵌入式开发、方案经理",
+      "updatedAt": "2026-12-09",
+      "deadlineRaw": "招满即止",
+      "deadlineDate": null,
+      "applyUrl": "https://znvhr.zhiye.com/campus/jobs",
+      "noticeUrl": "https://qiuzhaowang.com/jobs/offerstar-436ae9296b1900690027b87510ffb412",
+      "exams": [
+        "未明确"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：两份聚合资料指向2027届秋招补录，招聘系统是校招入口。原招聘公众号正文未取得，未采用第三方的固定日期。与历史实习批次分开。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-central-southern-atc",
+      "company": "中国民用航空中南地区空中交通管理局",
+      "companyType": "事业单位",
+      "industry": "民航",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "广州,深圳,海口,郑州,武汉,长沙,南宁,桂林,汕头,珠海,三亚等（以岗位表为准）",
+      "positions": "通信导航监视28人、气象观测或预报8人、气象设备维护维修5人、财务1人、基建1人、心理学1人",
+      "updatedAt": "2026-12-09",
+      "deadlineRaw": "2026-12-16",
+      "deadlineDate": "2026-12-16",
+      "applyUrl": "https://job.msatmb.cn:18080/#/",
+      "noticeUrl": "https://www.5rc.com/zhaokao/640748/",
+      "exams": [
+        "需要笔试"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：与公告转载和广西分局在西安电子科技大学就业网刊发的简章交叉核对，覆盖 44 人的整体招聘。12月8日开放报名。招聘入口实测可达，逐岗状态待核。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-wenzhou-atc",
+      "company": "中国民用航空温州空中交通管理站",
+      "companyType": "事业单位",
+      "industry": "民航",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "温州",
+      "positions": "通信导航监视",
+      "updatedAt": "2026-12-08",
+      "deadlineRaw": "2026-12-27",
+      "deadlineDate": "2026-12-27",
+      "applyUrl": null,
+      "noticeUrl": "https://career.hznu.edu.cn/campus/view/id/551498",
+      "exams": [
+        "未明确"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：两所高校就业网公告均写明12月27日截止。按简章发送报名材料到 wz_atc@126.com，页面显示的次年过期时间为站内展示时间。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-whu-staff",
+      "company": "武汉大学",
+      "companyType": "事业单位",
+      "industry": "高等教育",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "武汉（以岗位安排为准）",
+      "positions": "事业编学生辅导员34人、事业编专职管理人员4人；硕士及以上，原则上面向2027届非定向就业应届毕业生",
+      "updatedAt": "2026-12-07",
+      "deadlineRaw": "2026-12-18 24:00",
+      "deadlineDate": "2026-12-18",
+      "applyUrl": "http://recruit.whu.edu.cn",
+      "noticeUrl": "https://www.whu.edu.cn/info/5231/279954.htm",
+      "exams": [
+        "需要笔试"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：以武汉大学人事部公告为准，部分辅导员岗位有住宿和经历要求。",
+      "sourceRows": ""
+    },
+    {
+      "id": "research-20261213-ztccloud-campus",
+      "company": "深圳市中兴新云服务有限公司",
+      "companyType": "",
+      "industry": "财务数智化服务",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "财务及管理咨询、系统实施、产品与技术研发、销售及售前",
+      "updatedAt": "2026-09-29",
+      "deadlineRaw": "2026-12-31",
+      "deadlineDate": "2026-12-31",
+      "applyUrl": "https://www.ztccloud.com.cn/careers/campus.html",
+      "noticeUrl": "https://www.ztccloud.com.cn/insights/news/2026-09-29-campus-recruitment-2027-launch.html",
+      "exams": [
+        "未明确"
+      ],
+      "reviewNote": "2026-12-13（北京时间）核验：官网校招动态 https://www.ztccloud.com.cn/careers/campus-news.html 写明网申截至12月31日。这是本轮补收的既有秋招机会，逐岗开放情况以官网岗位为准。",
+      "sourceRows": ""
     }
   ]
 }

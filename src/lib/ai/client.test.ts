@@ -24,7 +24,7 @@ it("uses OpenAI Responses and omits unsupported temperature for GPT-6", () => {
   expect(getAiTemperature({ ...settings, providerId: "qwen", model: "qwen3.8-flash" })).toBe(0.3);
 });
 
-it("sends GPT-6.2 instructions and tools through the Responses API", async () => {
+it("sends GPT-6 instructions and tools through the Responses API", async () => {
   const fetch = vi.fn(async (_url: string, _init: RequestInit) => Response.json({
     id: "resp_test", created_at: 0, model: "gpt-6.2-sol", status: "completed", output: [],
     usage: { input_tokens: 1, input_tokens_details: { cached_tokens: 0 }, output_tokens: 1, output_tokens_details: { reasoning_tokens: 0 }, total_tokens: 2 },
@@ -32,7 +32,7 @@ it("sends GPT-6.2 instructions and tools through the Responses API", async () =>
   vi.stubGlobal("fetch", fetch);
   try {
     const provider = getAiProvider("openai");
-    for (const modelId of ["gpt-6.2-sol", "gpt-6.2-astra"]) {
+    for (const modelId of ["gpt-6.2-sol", "gpt-6.2-astra", "gpt-6.3-astra"]) {
       const config: EffectiveAiSettings = { provider, providerId: provider.id, model: modelId, baseUrl: provider.baseUrl,
         apiKey: "synthetic-key", enabled: true, temperature: 0.3, requiresApiKey: true };
       await generateText({ model: createAiModel(config), temperature: getAiTemperature(config),
@@ -98,6 +98,8 @@ it("omits fixed sampling parameters on native services and gateways, preserving 
   try {
     for (const [providerId, modelId, temperature] of [
       ["minimax", "MiniMax-M3.1-Flash", undefined],
+      ["minimax", "MiniMax-M4", undefined],
+      ["openrouter", "minimax/minimax-m4", undefined],
       ["minimax", "MiniMax-M3", undefined],
       ["minimax", "MiniMax-M2.7", 0.3],
       ["moonshot", "kimi-k3.1-pro", undefined],
