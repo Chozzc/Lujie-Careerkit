@@ -219,6 +219,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "google/gemini-3.5-flash-lite",
       "google/gemini-3.1-pro-preview",
       "deepseek/deepseek-v4-pro",
+      "deepseek/deepseek-v4.1-flash-1214",
       "deepseek/deepseek-v4.1-flash",
       "deepseek/deepseek-v4.1-flash-1017",
       "qwen/qwen4-max",

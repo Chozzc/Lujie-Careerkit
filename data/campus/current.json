@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceName": "27届实习校招投递表与招聘公告增补",
-  "preparedAt": "2026-12-13",
+  "preparedAt": "2026-12-17",
   "records": [
     {
       "id": "fs-fdb9a3ef69f0e039",
@@ -30055,7 +30055,7 @@
       "exams": [
         "未明确"
       ],
-      "reviewNote": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：广州城市理工学院就业网刊载同一届校招，包含算法、研发、交付、产品运营、职能和销售方向。投递仍使用原目录链接；具体截止日待核。 来源 https://jyw.gcut.edu.cn/2026/1204/c2784a216557/page.htm",
       "sourceRows": "1233"
     },
     {
@@ -69154,6 +69154,150 @@
       ],
       "reviewNote": "2026-12-13（北京时间）核验：官网校招动态 https://www.ztccloud.com.cn/careers/campus-news.html 写明网申截至12月31日。这是本轮补收的既有秋招机会，逐岗开放情况以官网岗位为准。",
       "sourceRows": ""
+    },
+    {
+      "id": "research-20261217-sac",
+      "company": "中国证券业协会",
+      "companyType": "行业协会",
+      "industry": "金融/证券",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "综合管理、自律管理、信息技术（网络安全），合计8人",
+      "updatedAt": "2026-12-16",
+      "deadlineRaw": "2026年12月16日—2027年1月3日",
+      "deadlineDate": "2027-01-03",
+      "applyUrl": "https://sac2027campus.zhaopin.com",
+      "noticeUrl": "https://www.csrc.gov.cn/csrc/c100082/c7677663/content.shtml",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：证监会刊登，硕士及以上为主；网络安全岗本科及以上。"
+    },
+    {
+      "id": "research-20261217-amac",
+      "company": "中国证券投资基金业协会",
+      "companyType": "行业协会",
+      "industry": "金融/基金",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "行业服务与自律管理、数据治理与系统开发、IT运维与安全、综合管理",
+      "updatedAt": "2026-12-02",
+      "deadlineRaw": "2026年12月27日",
+      "deadlineDate": "2026-12-27",
+      "applyUrl": "https://campus.51job.com/amac2027/",
+      "noticeUrl": "https://www.csrc.gov.cn/csrc/c100082/c7674493/content.shtml",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：补收证监会刊登的招聘公告，面向2027年本科及以上应届生。"
+    },
+    {
+      "id": "research-20261217-csisc",
+      "company": "中证中小投资者服务中心有限责任公司",
+      "companyType": "未明确",
+      "industry": "金融/证券",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "上海",
+      "positions": "法律研究、法律业务、财会业务、金融业务",
+      "updatedAt": "2026-12-07",
+      "deadlineRaw": "2027年1月15日24点前",
+      "deadlineDate": "2027-01-15",
+      "applyUrl": "https://csisc.zhaopin.com",
+      "noticeUrl": "https://www.csrc.gov.cn/csrc/c100082/c7675599/content.shtml",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：证监会刊登；硕士及以上，法律研究岗要求博士，网申同时按公告发送简历邮件。"
+    },
+    {
+      "id": "research-20261217-hesai-supplement",
+      "company": "禾赛科技",
+      "companyType": "民企",
+      "industry": "汽车电子/传感器",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "上海、杭州等（按岗位）",
+      "positions": "2027届秋招补录。硬件、制造、质量、器件、软件、芯片方向",
+      "updatedAt": "2026-12-09",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://www.hesaitech.com/cn/careers/",
+      "noticeUrl": "https://wtu.91wllm.cn/news/view/aid/307903/tag/xxtz",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：武汉纺织大学刊载来源注明为禾赛科技的补录通知；西安交大就业汇总提供岗位方向和官网。补录独立于旧秋招批次，截止日和逐岗状态待核。"
+    },
+    {
+      "id": "research-20261217-longcheer-supplement",
+      "company": "龙旗科技",
+      "companyType": "民企",
+      "industry": "电子/智能硬件",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "上海、深圳、西安、合肥、惠州、南昌、苏州（按岗位）",
+      "positions": "2027届秋招补录。研发技术、生产与物料计划、采购履行、工艺工程等方向",
+      "updatedAt": "2026-12-12",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/longcheer/166561#/jobs",
+      "noticeUrl": "https://haue.goworkla.cn/module/position_brief_detail/id-116110/nid-6488",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：河南工程学院刊载补录，岗位与城市交叉核对公开简章转载。校方页面到期时间不是企业报名截止日。"
+    },
+    {
+      "id": "research-20261217-rysen",
+      "company": "源升智能",
+      "companyType": "未明确",
+      "industry": "机器人/智能硬件",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "深圳南山区",
+      "positions": "触觉研发、电机控制、机器人嵌入式软件与测试、硬件、运动控制、具身操作等8个方向，共18人",
+      "updatedAt": "2026-12-03",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/dexcelbot/164169",
+      "noticeUrl": "https://job.hust.edu.cn/zpinfo1/2472998.htm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-17 19:33（北京时间）核验：华中科技大学就业网刊载简章，西安交大12月14日汇总再次列出；逐岗开放和截止日期待核。"
     }
   ]
 }

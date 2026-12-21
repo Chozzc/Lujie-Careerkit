@@ -60,6 +60,7 @@ describe("AI provider registry", () => {
     expect(getDefaultAiModel("mistral")).toBe("mistral-medium-3-5");
     expect(getAiProvider("mistral").models).toContain("mistral-small-latest");
     expect(getDefaultAiModel("openrouter")).toBe("openai/gpt-6.2-sol");
+    expect(getAiProvider("openrouter").models).toContain("deepseek/deepseek-v4.1-flash-1214");
     expect(getAiProvider("openrouter").models).toContain("mistralai/mistral-medium-3-5");
   });
 
