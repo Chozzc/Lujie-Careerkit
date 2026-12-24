@@ -28,6 +28,6 @@ export function createAiModel(config: EffectiveAiSettings) {
 export function getAiTemperature(config: EffectiveAiSettings) {
   // Fixed-sampling models also appear behind gateways; use the model ID there.
   const model = config.model.split("/").at(-1) ?? config.model;
-  return /^(?:gpt-[56](?:\.|-|$)|kimi-k3\.1(?:-|$)|minimax-(?:m3(?:\.|-|$)|m4$)|claude-(?:fable-5|(?:opus|sonnet|haiku)-5[.-]5)(?:\.|-|$))/i.test(model)
+  return /^(?:gpt-[56](?:\.|-|$)|kimi-k3\.1(?:-|$)|minimax-(?:m3(?:\.|-|$)|m4$)|claude-(?:fable-5|(?:opus|sonnet)-5[.-][56]|haiku-5[.-]5)(?:\.|-|$))/i.test(model)
     ? undefined : config.temperature;
 }

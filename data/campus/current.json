@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceName": "27届实习校招投递表与招聘公告增补",
-  "preparedAt": "2026-12-17",
+  "preparedAt": "2026-12-24",
   "records": [
     {
       "id": "fs-fdb9a3ef69f0e039",
@@ -69298,6 +69298,222 @@
       ],
       "sourceRows": "",
       "reviewNote": "2026-12-17 19:33（北京时间）核验：华中科技大学就业网刊载简章，西安交大12月14日汇总再次列出；逐岗开放和截止日期待核。"
+    },
+    {
+      "id": "research-20261224-sd-gold",
+      "company": "山东黄金集团有限公司",
+      "companyType": "地方国企",
+      "industry": "矿业",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "2027秋季校园招聘，具体单位和岗位见报名网站",
+      "updatedAt": "2026-12-22",
+      "deadlineRaw": "2027年1月5日",
+      "deadlineDate": "2027-01-05",
+      "applyUrl": "https://sdhjjt.zhaopin.com",
+      "noticeUrl": "https://www.sd-gold.com/cmscontent/5942.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：集团公告列明报名截止日，岗位及地点按网申系统。"
+    },
+    {
+      "id": "research-20261224-xiongan",
+      "company": "河北雄安新区",
+      "companyType": "事业单位",
+      "industry": "公共服务",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "河北雄安新区",
+      "positions": "面向2027年应届毕业生招聘优秀人才30名，具体岗位见公告附件",
+      "updatedAt": "2026-12-21",
+      "deadlineRaw": "2026年12月29日17:00",
+      "deadlineDate": "2026-12-29",
+      "applyUrl": "https://www.ixczk.com/index",
+      "noticeUrl": "https://www.xiongan.gov.cn/20261221/f8dcb26c22484884ae75b2cf6958c4d6/c.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：新区官网发布，12月22日9:00起报名。"
+    },
+    {
+      "id": "research-20261224-teda",
+      "company": "天津经济技术开发区管理委员会",
+      "companyType": "未明确",
+      "industry": "公共服务",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "天津",
+      "positions": "泰达优培计划：招商引资12人、企业服务8人，面向符合定向院校条件的应届研究生",
+      "updatedAt": "2026-12-14",
+      "deadlineRaw": "2026年12月28日16:00",
+      "deadlineDate": "2026-12-28",
+      "applyUrl": "https://hrss.tj.gov.cn/jsdw/rsksw",
+      "noticeUrl": "https://www.teda.gov.cn/contents/29/118440.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：泰达政务网原文，院校和学科限制见公告附件。"
+    },
+    {
+      "id": "research-20261224-dafeng-edu",
+      "company": "盐城市大丰区教育系统",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "江苏盐城大丰区",
+      "positions": "高中教师48人，学科和岗位条件见岗位表",
+      "updatedAt": "2026-12-18",
+      "deadlineRaw": "2027年1月1日16:00",
+      "deadlineDate": "2027-01-01",
+      "applyUrl": "https://www.ycdf91.cn",
+      "noticeUrl": "https://www.dafeng.gov.cn/art/2026/12/18/art_24626_4476760.html",
+      "exams": [
+        "部分免笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：区政府公告：12月28日9:00开始报名，此处截止为首次报名，资格初审、陈述申辩和缴费另有时间。"
+    },
+    {
+      "id": "research-20261224-yancheng-port",
+      "company": "江苏盐城港控股集团有限公司",
+      "companyType": "地方国企",
+      "industry": "港口/物流",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "江苏盐城",
+      "positions": "14个岗位、15人，具体岗位和单位见招聘岗位表",
+      "updatedAt": "2026-12-22",
+      "deadlineRaw": "2026年12月31日18:00",
+      "deadlineDate": "2026-12-31",
+      "applyUrl": "https://hr.jsycport.com:10443/recruit#/index",
+      "noticeUrl": "https://www.jsycport.com/html/856/2026-12-22/content-27040.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：集团官网公告，按指定招聘系统报名，每人限报一岗。"
+    },
+    {
+      "id": "research-20261224-yancheng-state-investment",
+      "company": "盐城市国有资产投资集团有限公司",
+      "companyType": "地方国企",
+      "industry": "国有资产投资",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "",
+      "positions": "11个岗位、12人，具体方向和地点见岗位表",
+      "updatedAt": "2026-12-23",
+      "deadlineRaw": "2027年1月4日18:00",
+      "deadlineDate": "2027-01-04",
+      "applyUrl": null,
+      "noticeUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/1/1978/471336803400705",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：公开转载为证，公告附件列有各岗位报名邮箱，12月24日8:30起接受报名。"
+    },
+    {
+      "id": "research-20261224-yancheng-haixing",
+      "company": "盐城市海兴控股集团有限公司",
+      "companyType": "地方国企",
+      "industry": "园区开发/产业投资",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "江苏盐城（按岗位）",
+      "positions": "集团及下属公司10个岗位、11人，岗位见附件",
+      "updatedAt": "2026-12-23",
+      "deadlineRaw": "2026年12月31日（工作日17:30）",
+      "deadlineDate": "2026-12-31",
+      "applyUrl": null,
+      "noticeUrl": "https://www.fenbi.com/page/exam-information-detail/471320934510592",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：公开转载为证，按公告邮箱投递，公告只在工作日规定时段受理。"
+    },
+    {
+      "id": "research-20261224-nanjing-water",
+      "company": "南京水务集团有限公司",
+      "companyType": "地方国企",
+      "industry": "供排水",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "江苏南京",
+      "positions": "电气、人工智能、给排水、投融资、汉语言文学等专业方向",
+      "updatedAt": "2026-12-15",
+      "deadlineRaw": "2026年12月25日24:00",
+      "deadlineDate": "2026-12-25",
+      "applyUrl": null,
+      "noticeUrl": "https://nj.bendibao.com/job/20261215/184720.shtm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：转载公告面向2027年应届本科及以上毕业生，报名表和提交材料按公告邮件方式办理。"
+    },
+    {
+      "id": "research-20261224-yuneng",
+      "company": "河南豫能控股股份有限公司",
+      "companyType": "地方国企",
+      "industry": "能源/电力",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "河南（按岗位）",
+      "positions": "能源动力、电气、机械、自动化、计算机、会计及财务管理等方向",
+      "updatedAt": "2026-12-16",
+      "deadlineRaw": "2026年12月28日",
+      "deadlineDate": "2026-12-28",
+      "applyUrl": "https://hnic.hotjob.cn",
+      "noticeUrl": "https://zz.bendibao.com/job/20261216/156978.shtm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-24 22:32（北京时间）核验：招聘简章转载，另接受符合条件的2026届未就业毕业生和留学回国人员。"
     }
   ]
 }

@@ -32,7 +32,8 @@ describe("AI provider registry", () => {
     expect(getDefaultAiModel("qwen")).toBe("qwen3.8-flash");
     expect(getDefaultAiModel("gemini-via-openrouter")).toBe("google/gemini-3.8-flash");
     expect(getDefaultAiModel("zhipu")).toBe("glm-5.3-flash");
-    expect(getDefaultAiModel("anthropic-via-openrouter")).toBe("anthropic/claude-sonnet-5.5");
+    expect(getDefaultAiModel("anthropic-via-openrouter")).toBe("anthropic/claude-sonnet-5.6");
+    expect(getCurrentAiModel("anthropic-via-openrouter", "anthropic/claude-sonnet-5.5")).toBe("anthropic/claude-sonnet-5.5");
     expect(getAiProvider("siliconflow").baseUrl).toBe("https://api.siliconflow.cn/v1");
     expect(getAiProvider("siliconflow").models).toContain("Pro/moonshotai/Kimi-K2.6");
     expect(getAiProvider("siliconflow").models).toContain("Pro/zai-org/GLM-5.1");
@@ -44,6 +45,7 @@ describe("AI provider registry", () => {
     expect(getAiProvider("qwen").models).toContain("qwen3.8-max");
     expect(getAiProvider("qwen").models).not.toContain("qwen3.8-max-prime");
     expect(getAiProvider("gemini-via-openrouter").models).toContain("google/gemini-3.1-pro-preview");
+    expect(getAiProvider("gemini-via-openrouter").models).toContain("google/gemini-helium");
     expect(getAiProvider("gemini-via-openrouter").models).not.toContain("google/gemini-3.5-pro");
     expect(getAiProvider("openrouter").models).toContain("anthropic/claude-fable-5.1");
     expect(getAiProvider("moonshot").models).toContain("kimi-k3");
@@ -54,6 +56,7 @@ describe("AI provider registry", () => {
     expect(getAiProvider("xai").models).toContain("grok-4.7");
     expect(getAiProvider("volcengine").models).toContain("doubao-seed-2-1-lite-260915");
     expect(getAiProvider("anthropic-via-openrouter").models).toContain("anthropic/claude-opus-5.5");
+    expect(getAiProvider("anthropic-via-openrouter").models).toContain("anthropic/claude-opus-5.6");
     expect(getAiProvider("groq").models).toContain("openai/gpt-oss-120b");
     expect(getAiProvider("groq").models).not.toContain("groq/compound");
     expect(getAiProvider("ollama").models).toContain("gpt-oss:120b");
@@ -101,6 +104,8 @@ describe("AI provider registry", () => {
       "openai/gpt-6.3-astra", "openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "google/gemini-4-neon", "qwen/qwen4-max",
       "qwen/qwen4-35b-a3b", "z-ai/glm-5.4", "stepfun/step-5", "xiaomi/mimo-v2.6-flash-mopd", "amazon/ergo-1.0",
       "tencent/hy4-flash", "thinkingmachines/inkling-2-mini",
+      "anthropic/claude-sonnet-5.6", "anthropic/claude-opus-5.6",
+      "google/gemini-helium", "tencent/hy4.1-flash", "meta/muse-glimmer-1.5",
     ]));
     expect(getCurrentAiModel("anthropic-via-openrouter", "anthropic/claude-fable-5.1")).toBe("anthropic/claude-fable-5.1");
     expect(getCurrentAiModel("openrouter", "openai/gpt-6.1-sol")).toBe("openai/gpt-6.1-sol");
