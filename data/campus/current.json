@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceName": "27届实习校招投递表与招聘公告增补",
-  "preparedAt": "2026-12-24",
+  "preparedAt": "2026-12-31",
   "records": [
     {
       "id": "fs-fdb9a3ef69f0e039",
@@ -69514,6 +69514,270 @@
       ],
       "sourceRows": "",
       "reviewNote": "2026-12-24 22:32（北京时间）核验：招聘简章转载，另接受符合条件的2026届未就业毕业生和留学回国人员。"
+    },
+    {
+      "id": "research-20261231-china-logistics",
+      "company": "中国物流集团有限公司",
+      "companyType": "央企",
+      "industry": "物流/供应链",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "全国多地及海外（按岗位）",
+      "positions": "物流供应链、交通运输、计算机与数据、财会、法学、语言等方向",
+      "updatedAt": "2026-12-28",
+      "deadlineRaw": "2027年1月11日",
+      "deadlineDate": "2027-01-11",
+      "applyUrl": null,
+      "noticeUrl": "https://nj.bendibao.com/job/20261228/184981.shtm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：转载简章面向2027届及符合条件的境外毕业生。按招聘长图扫码投递，含海外岗位，每人最多申请3个。"
+    },
+    {
+      "id": "research-20261231-huizhou-water",
+      "company": "惠州市水务集团有限公司",
+      "companyType": "地方国企",
+      "industry": "供排水",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "广东惠州（按岗位）",
+      "positions": "智慧水务、信息技术、给排水、机电、工程管理、人力资源等方向，共32人",
+      "updatedAt": "2026-12-25",
+      "deadlineRaw": "2027年1月8日17:30",
+      "deadlineDate": "2027-01-08",
+      "applyUrl": "https://hzzn.ikaowu.com",
+      "noticeUrl": "https://www.gaoxiaojob.com/announcement/detail/456107.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：集团公告原文经网页索引可读，直开曾返回404，详情链接采用可读的全文转载。适用2027届及符合公告条件的其他毕业生。"
+    },
+    {
+      "id": "research-20261231-jxcc-xinrui",
+      "company": "江西铜业鑫瑞科技有限公司",
+      "companyType": "地方国企",
+      "industry": "有色金属/制造",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "江西（按岗位）",
+      "positions": "2027年度第二批次，4个岗位共4人，岗位明细见附件",
+      "updatedAt": "2026-12-25",
+      "deadlineRaw": "2027年1月25日24:00",
+      "deadlineDate": "2027-01-25",
+      "applyUrl": null,
+      "noticeUrl": "https://www.jxcc.com/recruitmentAnnouncement/details_475_7751.html",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：官网公告为2027年度第二批次。按官网全球招聘栏目或江铜集团招聘公众号投递，具体学历和毕业日期以岗位明细为准。"
+    },
+    {
+      "id": "research-20261231-cbpm",
+      "company": "中国印钞造币集团有限公司",
+      "companyType": "央企",
+      "industry": "印钞造币/制造",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "按岗位",
+      "positions": "计划12个岗位共13人，岗位与地点见需求表",
+      "updatedAt": "2026-12-22",
+      "deadlineRaw": "2027年1月11日17:00",
+      "deadlineDate": "2027-01-11",
+      "applyUrl": "https://cbpm.zhaopin.com/index.html",
+      "noticeUrl": "https://career.nankai.edu.cn/correcruit/content/id/121076.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：高校就业网转载完整简章，招聘专页可核对岗位。面向2027届及符合条件的其他毕业生，每人限报1岗。"
+    },
+    {
+      "id": "research-20261231-gd-broadcast",
+      "company": "广东广播电视台",
+      "companyType": "事业单位",
+      "industry": "媒体/广播电视",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "广东（按岗位）",
+      "positions": "内容创制、媒体运营、技术、综合职能，逐岗确认是否接受校园招聘",
+      "updatedAt": "2026-12-28",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://campus.51job.com/grt/",
+      "noticeUrl": "https://career.nankai.edu.cn/correcruit/content/id/121104.html",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：高校就业网发布的招聘简章同时包含校园和社会招聘。已核实校招面向2027届，另接受符合条件的其他毕业生。统一截止日未公布。"
+    },
+    {
+      "id": "research-20261231-cicams-plastic",
+      "company": "中国医学科学院整形外科医院",
+      "companyType": "事业单位",
+      "industry": "医疗卫生",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "北京",
+      "positions": "专业技术岗位，岗位及专业要求见简章附件",
+      "updatedAt": "2026-12-30",
+      "deadlineRaw": "2027年1月6日18:00",
+      "deadlineDate": "2027-01-06",
+      "applyUrl": "https://socialexam.21wecan.com",
+      "noticeUrl": "https://www.offcn.com/ylws/2026/1230/482347.html",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：转载为2027年校园招聘启事。报名系统每日8:30至20:30开放，2027年1月1日至3日维护关停；每人限报一个岗位。"
+    },
+    {
+      "id": "research-20261231-gw-amc",
+      "company": "中国长城资产管理股份有限公司",
+      "companyType": "央企",
+      "industry": "金融/资产管理",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "按岗位",
+      "positions": "经济金融、法务、财会、资产评估、信息技术等方向",
+      "updatedAt": "2026-12-01",
+      "deadlineRaw": "2026年12月27日",
+      "deadlineDate": "2026-12-27",
+      "applyUrl": "https://gwamcc.zhiye.com",
+      "noticeUrl": "https://www.gwamcc.com/JobDatetal.aspx?ID=79462&liName=129",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：已核到上轮待查的招聘方原文。本批已过公告截止日，补入历史；由官网招聘系统网申，每人最多报2岗。"
+    },
+    {
+      "id": "research-20261231-zhihu-bep",
+      "company": "植护",
+      "companyType": "民营企业",
+      "industry": "消费品",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "按岗位",
+      "positions": "BEP集团管培生，机械生产、计算机、人力、财务、战略发展与分析等方向",
+      "updatedAt": "2026-12-25",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": null,
+      "noticeUrl": "https://jdjywpt.jlu.edu.cn/portal/jyzp/recruit/details?id=1171198e5b7a455cbf46864c5445813c",
+      "exams": [
+        "线上测评"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：高校就业网简章列有网申、线上测评、面试安排及招聘方联系邮箱。统一截止日未公布。"
+    },
+    {
+      "id": "research-20261231-xiaohe-makeup",
+      "company": "晓禾教育科技有限公司",
+      "companyType": "民营企业",
+      "industry": "教育培训",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "湖北武汉、湖北襄阳、湖北宜昌、河南郑州",
+      "positions": "中小学教师、数学及科学方向竞赛教练、高中数理化教师",
+      "updatedAt": "2026-12-28",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": "https://jsj.top/f/SmEVA5",
+      "noticeUrl": "https://jdjywpt.jlu.edu.cn/mportal/recruit/details?id=57cb0a2be285408db2b0cbb68a4a5e69",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：高校就业网刊载27届秋招补录简章，同时接受2025和2026届。可按简章网申或邮件投递，统一截止日未公布。"
+    },
+    {
+      "id": "research-20261231-xdf-makeup",
+      "company": "新东方教育科技集团",
+      "companyType": "民营企业",
+      "industry": "教育培训",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "全国多地（按岗位）",
+      "positions": "学习机教师、青少年及高中教师、国际及国内考试教师、产品和运营等",
+      "updatedAt": "2026-12-25",
+      "deadlineRaw": "",
+      "deadlineDate": null,
+      "applyUrl": null,
+      "noticeUrl": "https://job.hust.edu.cn/zpinfo1/2476552.htm",
+      "exams": [
+        "未明确"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：高校就业网刊载2027届秋季研后补录，独立于已收录的常规秋招。按公告二维码投递，统一截止日和逐岗开放状态待核。"
+    },
+    {
+      "id": "research-20261231-yellow-river",
+      "company": "水利部黄河水利委员会所属事业单位",
+      "companyType": "事业单位",
+      "industry": "水利/公共服务",
+      "recruitmentTypes": [
+        "秋招"
+      ],
+      "targets": [
+        "2027届"
+      ],
+      "location": "沿黄地区（按岗位）",
+      "positions": "第一批公开招聘，209个岗位共214人，工程运行、信息化、水文及综合管理等方向",
+      "updatedAt": null,
+      "deadlineRaw": "2027年1月15日12:00",
+      "deadlineDate": "2027-01-15",
+      "applyUrl": null,
+      "noticeUrl": "https://hera-webapp.fenbi.com/api/article/detail?app=web&id=471379121828864",
+      "exams": [
+        "需要笔试"
+      ],
+      "sourceRows": "",
+      "reviewNote": "2026-12-31 10:44（北京时间）核验：转载公告明确招聘对象含2027届。2027年1月8日12:00起，按公告指引进入黄河网招聘专栏报名；当前未到报名开放时间，原公告发布日期待核。"
     }
   ]
 }

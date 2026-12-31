@@ -48,6 +48,9 @@ describe("AI provider registry", () => {
     expect(getAiProvider("gemini-via-openrouter").models).toContain("google/gemini-helium");
     expect(getAiProvider("gemini-via-openrouter").models).not.toContain("google/gemini-3.5-pro");
     expect(getAiProvider("openrouter").models).toContain("anthropic/claude-fable-5.1");
+    expect(getAiProvider("openrouter").models).toContain("moonshotai/kimi-k3.2-flash");
+    expect(getCurrentAiModel("openrouter", "moonshotai/kimi-k3.2-flash")).toBe("moonshotai/kimi-k3.2-flash");
+    expect(getAiProvider("moonshot").models).not.toContain("kimi-k3.2-flash");
     expect(getAiProvider("moonshot").models).toContain("kimi-k3");
     expect(getAiProvider("zhipu").models).toContain("glm-5.3");
     expect(getAiProvider("deepseek").models).not.toContain("deepseek-chat");

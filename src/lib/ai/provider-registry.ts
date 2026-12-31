@@ -234,6 +234,7 @@ export const AI_PROVIDERS: AiProviderDefinition[] = [
       "qwen/qwen3.8-max-0902",
       "qwen/qwen3.8-max-prime",
       "qwen/qwen3.7-plus",
+      "moonshotai/kimi-k3.2-flash",
       "moonshotai/kimi-k3",
       "moonshotai/kimi-k3.1-pro",
       "minimax/minimax-m3.1-flash",

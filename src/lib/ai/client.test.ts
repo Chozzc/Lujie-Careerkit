@@ -104,6 +104,7 @@ it("omits fixed sampling parameters on native services and gateways, preserving 
       ["minimax", "MiniMax-M2.7", 0.3],
       ["moonshot", "kimi-k3.1-pro", undefined],
       ["moonshot", "kimi-k3.1-pro-highspeed", undefined],
+      ["openrouter", "moonshotai/kimi-k3.2-flash", undefined],
       ["openrouter", "openai/gpt-6.1-terra", undefined],
       ["anthropic-via-openrouter", "anthropic/claude-haiku-5.5", undefined],
       ["anthropic-via-openrouter", "anthropic/claude-fable-5.2", undefined],
@@ -144,12 +145,14 @@ it("omits fixed sampling parameters on native services and gateways, preserving 
   }
 });
 
-it("round-trips OpenRouter encrypted reasoning through real generated and streamed SDK tool loops", async () => {
-  const details = [{ type: "reasoning.encrypted", data: "synthetic-signed-payload", id: "reasoning-1", format: "anthropic-claude-v1", index: 0 }];
+it("round-trips OpenRouter reasoning through real generated and streamed SDK tool loops", async () => {
+  const encryptedDetails = [{ type: "reasoning.encrypted", data: "synthetic-signed-payload", id: "reasoning-1", format: "anthropic-claude-v1", index: 0 }];
+  const textDetails = [{ type: "reasoning.text", text: "synthetic reasoning", id: "reasoning-1", format: "unknown", index: 0 }];
   const requests: Record<string, unknown>[] = [];
   vi.stubGlobal("fetch", vi.fn(async (url: string, init: RequestInit) => {
     expect(url).toBe("https://openrouter.ai/api/v1/chat/completions");
     const body = JSON.parse(String(init.body));
+    const details = body.model === "moonshotai/kimi-k3.2-flash" ? textDetails : encryptedDetails;
     requests.push(body);
     const first = !body.messages.some((m: { role: string }) => m.role === "tool");
     const call = { id: "call-1", type: "function", function: { name: "lookup", arguments: "{}" } };
@@ -165,16 +168,22 @@ it("round-trips OpenRouter encrypted reasoning through real generated and stream
       : { role: "assistant", content: "found" }, finish_reason: first ? "tool_calls" : "stop" }] });
   }));
   try {
-    for (const providerId of ["openrouter", "anthropic-via-openrouter", "gemini-via-openrouter"]) {
+    for (const [providerId, modelId] of [
+      ["openrouter", "moonshotai/kimi-k3.2-flash"],
+      ["openrouter", undefined],
+      ["anthropic-via-openrouter", undefined],
+      ["gemini-via-openrouter", undefined],
+    ] as const) {
       const provider = getAiProvider(providerId);
-      const model = createAiModel({ provider, providerId, model: provider.defaultModel, baseUrl: provider.baseUrl,
+      const model = createAiModel({ provider, providerId, model: modelId ?? provider.defaultModel, baseUrl: provider.baseUrl,
         apiKey: "synthetic-key", enabled: true, temperature: 0.3, requiresApiKey: true });
       const options = { model, prompt: "look up", tools: { lookup: tool({ inputSchema: z.object({}), execute: async () => "found" }) }, stopWhen: stepCountIs(2), maxRetries: 0 };
       expect((await generateText(options)).text).toBe("found");
       expect(await streamText(options).text).toBe("found");
     }
-    expect(requests).toHaveLength(12);
+    expect(requests).toHaveLength(16);
     for (const request of requests.filter((_, index) => index % 2 === 1)) {
+      const details = request.model === "moonshotai/kimi-k3.2-flash" ? textDetails : encryptedDetails;
       expect(request.messages).toEqual(expect.arrayContaining([
         expect.objectContaining({ role: "assistant", reasoning_details: details }),
         expect.objectContaining({ role: "tool", tool_call_id: "call-1", content: "found" }),
